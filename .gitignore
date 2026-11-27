@@ -1,0 +1,17 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Local test output (the grader writes its own /output)
+output/
+entry.txt
+
+# Editors and OS artefacts
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Local notes and scratch, never part of the entry
+*.log
+*.tmp
